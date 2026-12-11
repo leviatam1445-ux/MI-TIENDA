@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos disponibles | MiTienda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">MiTienda</a>
+      <a href="index.html" class="inventory-link">Volver a la tienda</a>
+    </div>
+  </header>
+
+  <main class="main-container inventory-page">
+    <section class="banner">
+      <h1>Productos disponibles</h1>
+      <p>Consulta el inventario. Inicia sesión como administrador para modificarlo.</p>
+    </section>
+
+    <section id="adminLoginSection" class="inventory-form-section" aria-labelledby="adminLoginTitle">
+      <h2 id="adminLoginTitle">Acceso de administrador</h2>
+      <form id="adminLoginForm" class="inventory-form">
+        <label>
+          Correo electrónico
+          <input name="email" type="email" autocomplete="username" required />
+        </label>
+        <label>
+          Contraseña
+          <input name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <button class="product-card__btn inventory-form__submit" type="submit">Iniciar sesión</button>
+      </form>
+      <p id="authMessage" class="inventory-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <div id="adminControls" hidden>
+      <div class="admin-session-bar">
+        <p>Sesión de administrador activa.</p>
+        <button id="adminLogoutBtn" type="button">Cerrar sesión</button>
+      </div>
+
+      <section class="inventory-form-section" aria-labelledby="addProductTitle">
+        <div class="inventory-form__heading">
+          <h2 id="addProductTitle">Agregar producto</h2>
+          <button id="cancelEditBtn" class="inventory-cancel-edit" type="button" hidden>Cancelar modificación</button>
+        </div>
+        <form id="productForm" class="inventory-form">
+        <label>
+          Nombre del producto
+          <input name="titulo" type="text" maxlength="100" required />
+        </label>
+        <label>
+          Precio ($)
+          <input name="precio" type="number" min="0.01" step="0.01" required />
+        </label>
+        <label>
+          Categoría
+          <select name="categoria" required>
+            <option value="tecnologia">Tecnología</option>
+            <option value="hogar">Hogar</option>
+            <option value="accesorios">Accesorios</option>
+            <option value="ordenadores">Ordenadores</option>
+          </select>
+        </label>
+        <label>
+          Condición
+          <select name="condicion" required>
+            <option value="Nuevo">Nuevo</option>
+            <option value="Usado">Usado</option>
+          </select>
+        </label>
+        <label class="inventory-form__wide">
+          Descripción
+          <textarea name="descripcion" rows="5" maxlength="1500" required></textarea>
+        </label>
+        <label class="inventory-form__wide">
+          Fotos del producto
+          <input id="productImageFile" name="imagenArchivo" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple />
+          <small>Agrega hasta 5 fotos en total. Cada archivo debe pesar como máximo 500 KB.</small>
+          <div id="imagePreview" class="inventory-gallery-preview" aria-live="polite"></div>
+        </label>
+        <label class="inventory-form__wide">
+          Enlaces de fotos (opcional)
+          <textarea name="imagenes" rows="3" placeholder="Pega un enlace por línea: https://ejemplo.com/foto.jpg"></textarea>
+          <small>Puedes combinar enlaces e imágenes de tu dispositivo.</small>
+        </label>
+        <button class="product-card__btn inventory-form__submit" type="submit">Guardar producto</button>
+        </form>
+        <p id="formMessage" class="inventory-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="inventory-form-section" aria-labelledby="storeSettingsTitle">
+        <h2 id="storeSettingsTitle">Contactos y medios de pago</h2>
+        <p class="settings-intro">Estos datos se muestran en los detalles y al finalizar el pedido. Se guardan en Supabase y se comparten con la tienda.</p>
+        <form id="storeSettingsForm" class="inventory-form">
+        <label>
+          WhatsApp (con código de país)
+          <input name="whatsapp" type="tel" placeholder="584121234567" required />
+        </label>
+        <label>
+          Página o perfil de Facebook
+          <input name="facebook" type="url" placeholder="https://facebook.com/tu-pagina" />
+        </label>
+        <label class="inventory-form__wide">
+          Pago móvil
+          <input name="pagoMovil" type="text" maxlength="180" placeholder="Banco, teléfono y cédula" />
+        </label>
+        <label class="inventory-form__wide">
+          Binance Pay
+          <input name="binance" type="text" maxlength="180" placeholder="Usuario, ID o instrucciones de pago" />
+        </label>
+        <label class="inventory-form__wide">
+          PayPal
+          <input name="paypal" type="text" maxlength="180" placeholder="Correo o enlace de pago" />
+        </label>
+        <label class="inventory-form__wide">
+          Transferencia bancaria
+          <textarea name="transferencia" rows="3" maxlength="300" placeholder="Banco, titular, cuenta y documento"></textarea>
+        </label>
+        <button class="product-card__btn inventory-form__submit" type="submit">Guardar contactos y pagos</button>
+        </form>
+        <p id="settingsMessage" class="inventory-message" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+
+    <section class="currency-section" aria-labelledby="currencyTitle">
+      <h2 id="currencyTitle">Convertidor de dólar a bolívares</h2>
+      <p>La tasa oficial del BCV se consulta automáticamente mediante DolarApi.com.</p>
+      <div class="currency-form">
+        <label>
+          Monto en dólares (USD)
+          <input id="dollarAmount" type="number" min="0" step="any" value="1" />
+        </label>
+        <label>
+          Tasa oficial (Bs/USD)
+          <input id="exchangeRate" type="number" readonly placeholder="Consultando..." />
+        </label>
+      </div>
+      <div class="currency-status-row">
+        <p id="exchangeRateStatus" class="currency-status" aria-live="polite">Consultando la tasa del BCV...</p>
+        <button id="refreshRateBtn" class="currency-refresh" type="button">Actualizar tasa</button>
+      </div>
+      <p id="conversionResult" class="currency-result" aria-live="polite">
+        Esperando la tasa oficial para calcular el equivalente en Bs.
+      </p>
+    </section>
+
+    <section class="inventory-products" aria-labelledby="availableTitle">
+      <div class="inventory-products__heading">
+        <h2 id="availableTitle">Inventario</h2>
+        <span id="inventoryCount" class="results-info"></span>
+      </div>
+      <div id="inventoryList" class="inventory-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 MiTienda - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="catalog.js"></script>
+  <script src="productos.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiTienda | Compra Directa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section class="service-banner" aria-label="Servicios técnicos de MiTienda">
+    <div class="service-banner__intro">
+      <span class="service-banner__status" aria-hidden="true"></span>
+      <span class="service-banner__headline">Servicios para que tu equipo rinda al máximo</span>
+      <a class="service-banner__cta" href="#serviceRequest">Solicitar servicio</a>
+    </div>
+    <div class="service-banner__viewport">
+      <div class="service-banner__track">
+        <div class="service-banner__group">
+          <article class="service-banner__item">
+            <span class="service-banner__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="4" y="8" width="27" height="22" rx="3" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M12 37h11M17.5 30v7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <rect x="34" y="6" width="10" height="36" rx="2.5" stroke="currentColor" stroke-width="2.4"/>
+                <circle cx="39" cy="36" r="1" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy">
+              <strong>Ensamblaje de PC</strong>
+              <small>Armamos tu equipo a tu medida</small>
+            </span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M8 11.5A5.5 5.5 0 0 1 13.5 6h21a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9 7v-7.5a5.5 5.5 0 0 1-5-5v-13Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <circle cx="18" cy="18" r="1.5" fill="currentColor"/>
+                <circle cx="24" cy="18" r="1.5" fill="currentColor"/>
+                <circle cx="30" cy="18" r="1.5" fill="currentColor"/>
+                <path d="M30 37h10M35 32v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy">
+              <strong>Asesoría tecnológica</strong>
+              <small>Te ayudamos a elegir lo que necesitas</small>
+            </span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="7" width="27" height="25" rx="3" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M6 14h27M12 11h.1M16 11h.1M20 11h.1M19.5 21.5h8M23.5 17.5v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M34 27v13m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy">
+              <strong>Sistemas operativos</strong>
+              <small>Instalación y configuración</small>
+            </span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="m20 6 2 3.4a15 15 0 0 1 4 0L28 6l5 2-1 4a15 15 0 0 1 2.8 2.8l4-1 2 5-3.4 2a15 15 0 0 1 0 4l3.4 2-2 5-4-1a15 15 0 0 1-2.8 2.8l1 4-5 2-2-3.4a15 15 0 0 1-4 0L20 40l-5-2 1-4a15 15 0 0 1-2.8-2.8l-4 1-2-5 3.4-2a15 15 0 0 1 0-4L7 19l2-5 4 1a15 15 0 0 1 2.8-2.8l-1-4 5-2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="24" cy="22" r="5" stroke="currentColor" stroke-width="2.4"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy">
+              <strong>Servicio técnico</strong>
+              <small>Diagnóstico y mantenimiento de equipos</small>
+            </span>
+          </article>
+        </div>
+        <div class="service-banner__group" aria-hidden="true">
+          <article class="service-banner__item">
+            <span class="service-banner__icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="4" y="8" width="27" height="22" rx="3" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M12 37h11M17.5 30v7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <rect x="34" y="6" width="10" height="36" rx="2.5" stroke="currentColor" stroke-width="2.4"/>
+                <circle cx="39" cy="36" r="1" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy"><strong>Ensamblaje de PC</strong><small>Armamos tu equipo a tu medida</small></span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M8 11.5A5.5 5.5 0 0 1 13.5 6h21a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9 7v-7.5a5.5 5.5 0 0 1-5-5v-13Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <circle cx="18" cy="18" r="1.5" fill="currentColor"/><circle cx="24" cy="18" r="1.5" fill="currentColor"/><circle cx="30" cy="18" r="1.5" fill="currentColor"/>
+                <path d="M30 37h10M35 32v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy"><strong>Asesoría tecnológica</strong><small>Te ayudamos a elegir lo que necesitas</small></span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="7" width="27" height="25" rx="3" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M6 14h27M12 11h.1M16 11h.1M20 11h.1M19.5 21.5h8M23.5 17.5v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M34 27v13m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy"><strong>Sistemas operativos</strong><small>Instalación y configuración</small></span>
+          </article>
+          <article class="service-banner__item">
+            <span class="service-banner__icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="m20 6 2 3.4a15 15 0 0 1 4 0L28 6l5 2-1 4a15 15 0 0 1 2.8 2.8l4-1 2 5-3.4 2a15 15 0 0 1 0 4l3.4 2-2 5-4-1a15 15 0 0 1-2.8 2.8l1 4-5 2-2-3.4a15 15 0 0 1-4 0L20 40l-5-2 1-4a15 15 0 0 1-2.8-2.8l-4 1-2-5 3.4-2a15 15 0 0 1 0-4L7 19l2-5 4 1a15 15 0 0 1 2.8-2.8l-1-4 5-2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="24" cy="22" r="5" stroke="currentColor" stroke-width="2.4"/>
+              </svg>
+            </span>
+            <span class="service-banner__copy"><strong>Servicio técnico</strong><small>Diagnóstico y mantenimiento de equipos</small></span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra superior -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="#" class="navbar__logo" id="logoReset">MiTienda</a>
+      <a href="productos.html" class="inventory-link">Administrar productos</a>
+
+      <div class="search-autocomplete">
+        <div class="navbar__search">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Busca CPU, mouse, teclado, monitor, RAM, SSD y más..."
+            autocomplete="off"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-haspopup="listbox"
+            aria-controls="searchSuggestions"
+            aria-expanded="false"
+            aria-label="Buscar productos"
+          />
+          <button type="button" id="searchBtn" aria-label="Buscar">🔍</button>
+        </div>
+        <ul class="search-suggestions" id="searchSuggestions" role="listbox" aria-label="Sugerencias de productos" hidden></ul>
+      </div>
+
+      <button class="cart-toggle" id="openCartBtn">
+        🛒 Carrito <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+
+    <!-- Barra secundaria: Categorías y ordenamiento -->
+    <div class="navbar__sub">
+      <nav class="categories">
+        <button class="cat-btn active" data-category="todos">Todos</button>
+        <button class="cat-btn" data-category="tecnologia">Tecnología</button>
+        <button class="cat-btn" data-category="hogar">Hogar</button>
+        <button class="cat-btn" data-category="accesorios">Accesorios</button>
+        <button class="cat-btn" data-category="ordenadores">Ordenadores</button>
+      </nav>
+
+      <div class="filters-bar">
+        <select id="conditionFilter" aria-label="Filtrar por condición">
+          <option value="todos">Condición: Todas</option>
+          <option value="Nuevo">Nuevo</option>
+          <option value="Usado">Usado</option>
+        </select>
+
+        <select id="sortFilter" aria-label="Ordenar productos">
+          <option value="relevantes">Ordenar: Más relevantes</option>
+          <option value="menor-precio">Menor precio</option>
+          <option value="mayor-precio">Mayor precio</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="main-container">
+    <section class="banner">
+      <div class="banner__text">
+        <h1>Ofertas destacadas de la semana</h1>
+        <p>Compra directo, arma tu carrito y coordina el pago y la entrega al finalizar.</p>
+        <p id="exchangeRateInfo" class="exchange-rate-info" aria-live="polite">Consultando la tasa oficial del BCV...</p>
+      </div>
+    </section>
+
+    <div class="results-info">
+      <span id="resultsCount">Cargando productos...</span>
+    </div>
+
+    <!-- Grilla de productos -->
+    <section id="productsGrid" class="products-grid"></section>
+  </main>
+
+  <!-- Modal de Detalle del Producto (Estilo Facebook Marketplace / Mercado Libre) -->
+  <div class="modal-overlay" id="productModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
+      <button class="modal-close" id="closeModalBtn" aria-label="Cerrar detalles">✕</button>
+      <div class="modal-content" id="modalContent">
+        <!-- Se llena dinámicamente con JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel lateral del Carrito de Compras -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h2>Tu Carrito</h2>
+      <button class="cart-drawer__close" id="closeCartBtn">✕</button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItemsContainer">
+      <!-- Productos del carrito -->
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <strong id="cartTotal">$ 0</strong>
+      </div>
+      <button class="btn-whatsapp-full" id="checkoutBtn" type="button" disabled>
+        Continuar al pago
+      </button>
+      <div id="checkoutPanel" class="checkout-panel" hidden>
+        <h3>Elige tu medio de pago</h3>
+        <div id="paymentMethods" class="payment-methods"></div>
+        <button class="btn-whatsapp-full" id="checkoutWhatsAppBtn" type="button">
+          Confirmar pedido por WhatsApp
+        </button>
+      </div>
+      <button class="btn-clear-cart" id="clearCartBtn">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <!-- Notificación flotante (Toast) -->
+  <div class="toast" id="toast">Producto agregado al carrito</div>
+
+  <section class="assistant-panel" id="assistantPanel" role="dialog" aria-label="Asistente de MiTienda" aria-hidden="true" hidden>
+    <header class="assistant-panel__header">
+      <div class="assistant-panel__avatar" aria-hidden="true">🤖</div>
+      <div>
+        <h2>Ayudante MiTienda</h2>
+        <p>Respuestas rápidas sobre la tienda</p>
+      </div>
+      <button class="assistant-panel__close" id="assistantClose" type="button" aria-label="Cerrar asistente">×</button>
+    </header>
+    <div class="assistant-panel__messages" id="assistantMessages" aria-live="polite">
+      <p class="assistant-message assistant-message--bot">¡Hola! Puedo ayudarte a encontrar productos, usar el carrito o elegir un medio de pago. ¿Qué necesitas?</p>
+    </div>
+    <div class="assistant-panel__suggestions" id="assistantSuggestions">
+      <button type="button" data-assistant-question="¿Cómo busco un producto?">Buscar productos</button>
+      <button type="button" data-assistant-question="¿Cómo agrego al carrito?">Carrito</button>
+      <button type="button" data-assistant-question="¿Qué medios de pago hay?">Medios de pago</button>
+      <button type="button" data-assistant-question="Tengo un error en la página">Tengo un problema</button>
+    </div>
+    <form class="assistant-panel__form" id="assistantForm">
+      <input id="assistantInput" type="text" maxlength="240" placeholder="Escribe tu pregunta..." autocomplete="off" aria-label="Tu pregunta" required />
+      <button type="submit" aria-label="Enviar pregunta">➤</button>
+    </form>
+  </section>
+  <button class="assistant-launcher" id="assistantToggle" type="button" aria-label="Abrir ayudante MiTienda" aria-expanded="false" aria-controls="assistantPanel">
+    <span aria-hidden="true">🤖</span>
+    <span class="assistant-launcher__label">¿Te ayudo?</span>
+  </button>
+
+  <section class="service-request" id="serviceRequest" aria-labelledby="serviceRequestTitle">
+    <div class="service-request__card">
+      <div class="service-request__intro">
+        <span class="service-request__eyebrow">Atención personalizada</span>
+        <h2 id="serviceRequestTitle">Cuéntanos qué necesita tu equipo</h2>
+        <p>Describe el problema o el servicio que buscas y coordinaremos contigo por WhatsApp.</p>
+      </div>
+      <form class="service-request__form" id="serviceRequestForm">
+        <label class="service-request__field" for="serviceRequestType">
+          <span>¿Qué servicio necesitas?</span>
+          <select id="serviceRequestType" name="serviceType" required>
+            <option value="" selected disabled>Selecciona un servicio</option>
+            <option value="Ensamblaje de PC">Ensamblaje de PC</option>
+            <option value="Asesoría tecnológica">Asesoría tecnológica</option>
+            <option value="Instalación de sistema operativo">Instalación de sistema operativo</option>
+            <option value="Servicio técnico o reparación">Servicio técnico o reparación</option>
+            <option value="Otro servicio">Otro servicio</option>
+          </select>
+        </label>
+        <label class="service-request__field" for="serviceRequestDetails">
+          <span>Describe el problema o servicio con detalle</span>
+          <textarea
+            id="serviceRequestDetails"
+            name="details"
+            rows="5"
+            minlength="10"
+            maxlength="1500"
+            placeholder="Cuéntanos qué le sucede al equipo o qué trabajo necesitas..."
+            required
+          ></textarea>
+        </label>
+        <button class="service-request__submit" type="submit">Enviar solicitud por WhatsApp</button>
+        <p class="service-request__status" id="serviceRequestStatus" role="status" aria-live="polite" tabindex="-1"></p>
+        <p class="service-request__note">WhatsApp abrirá el mensaje para que lo revises y pulses Enviar.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 MiTienda - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
